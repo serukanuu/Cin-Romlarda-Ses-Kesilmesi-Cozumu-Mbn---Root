@@ -1,16 +1,14 @@
 <div align="center">
-
-# 📡 Xiaomi MBN Turkcell_TR Otomatik Kilit
-
-**Xiaomi 17 Pro Max (`popsicle` • Çin ROM) için olay tabanlı, sıfır pil tüketimli KernelSU MBN kilit modülü**
-
-[https://img.shields.io/badge/Sürüm-v5.2-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white]
-[https://img.shields.io/badge/KernelSU-Metamodule_Gerekli-2E7D32?style=for-the-badge&logo=android&logoColor=white]
-[https://img.shields.io/badge/HyperOS-OS4.0.8_%7C_OS4.0.10-1565C0?style=for-the-badge]
-[https://img.shields.io/badge/MBN-Turkcell__TR_(0x0A01F016]-FFC107?style=for-the-badge)
-[https://img.shields.io/badge/Pil_Etkisi-Sıfır_Döngü-00C853?style=for-the-badge]
-[https://img.shields.io/badge/Lisans-MIT-7B1FA2?style=for-the-badge]
-
+  <h1>📡 Xiaomi MBN Turkcell_TR Otomatik Kilit</h1>
+  <p><strong>Xiaomi 17 Pro Max (<code>popsicle</code> • Çin ROM) için olay tabanlı, sıfır pil tüketimli KernelSU MBN kilit modülü</strong></p>
+  <p>
+    <img src="https://img.shields.io/badge/S%C3%BCr%C3%BCm-v5.2-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white" alt="Sürüm" />
+    <img src="https://img.shields.io/badge/KernelSU-Metamodule_Gerekli-2E7D32?style=for-the-badge&logo=android&logoColor=white" alt="KernelSU" />
+    <img src="https://img.shields.io/badge/HyperOS-OS4.0.8_%7C_OS4.0.10-1565C0?style=for-the-badge" alt="HyperOS" />
+    <img src="https://img.shields.io/badge/MBN-Turkcell__TR_0x0A01F016-FFC107?style=for-the-badge" alt="MBN" />
+    <img src="https://img.shields.io/badge/Pil_Etkisi-S%C4%B1f%C4%B1r_D%C3%B6ng%C3%BC-00C853?style=for-the-badge" alt="Pil Etkisi" />
+    <img src="https://img.shields.io/badge/Lisans-MIT-7B1FA2?style=for-the-badge" alt="Lisans" />
+  </p>
 </div>
 
 ---
@@ -46,8 +44,4 @@
 > [!WARNING]
 > Modül `/vendor` bölümüne kalıcı yazma yapmaz (KernelSU overlay üzerinden çalışır). Yine de root ve modem yapılandırma değişiklikleri kullanıcının kendi sorumluluğundadır.
 
-<div align="center">
-
-Geliştirici: **serukanu** • MIT Lisansı
-
-</div>
+<p align="center">Geliştirici: <strong>serukanu</strong> • MIT Lisansı</p>
